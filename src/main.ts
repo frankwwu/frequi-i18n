@@ -6,8 +6,10 @@ import App from './App.vue';
 import { VueDraggableGrid } from './plugins/vue-grid-layout';
 import router from './router';
 import './styles/tailwind.css';
+import { translateUiText } from './utils/i18n';
 
 const myApp = createApp(App);
+myApp.config.globalProperties.$t = translateUiText;
 
 const pinia = createPinia();
 pinia.use(piniaPluginPersistedstate);
