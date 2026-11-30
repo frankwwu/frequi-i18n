@@ -11,3 +11,9 @@ interface ImportMeta {
 }
 
 declare const __COMMIT_HASH__: string;
+
+declare module 'vue' {
+  interface ComponentCustomProperties {
+    $t: (text: string, values?: Record<string, string | number>) => string;
+  }
+}
